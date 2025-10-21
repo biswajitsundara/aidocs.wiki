@@ -51,4 +51,18 @@ Ollama is a lightweight local runtime that allows us to run large language model
     LLAMA 3.1 COMMUNITY LICENSE AGREEMENT
     Llama 3.1 Version Release Date: July 23, 2024
 ```
+## How to stop Ollama
+```
+//Terminate the session
+ctrl+c
+
+//Stop all models
+ollama stop all
+
+//Stop a model
+ollama stop llama3.1
+
+//You will see empty list if nothing is running
+ollama ps
+```
 
