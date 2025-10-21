@@ -5,3 +5,22 @@ RAG (Retrieval-Augmented Generation) is a way to make large language models (LLM
 * Normal AI models (like GPT) only know what they were trained on — and that knowledge can be `outdated` or `incomplete`
 * RAG allows the model to access real, updated information (from your files, websites, or databases) making the answers more accurate and trustworthy.
 * Also lets us add new data anytime without retraining the entire model.
+
+## Setup Python
+There are multiple ways to install python, we are doing with virtual environment
+* A virtual environment keeps project dependencies isolated.
+* Create a folder lets say `rag-demo`
+* Run the below commands
+```console
+# create environment
+python -m venv venv
+
+# activate it
+# On Windows:
+venv\Scripts\activate
+
+# On macOS/Linux:
+source venv/bin/activate
+```
+* When activated, the terminal will show (venv) before the prompt.
+* When you are done, deactivate it `deactivate`
