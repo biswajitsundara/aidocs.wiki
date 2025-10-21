@@ -64,5 +64,8 @@ ollama stop llama3.1
 
 //You will see empty list if nothing is running
 ollama ps
+
+//Exit command
+/bye
 ```
 
