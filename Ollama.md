@@ -68,4 +68,26 @@ ollama ps
 //Exit command
 /bye
 ```
+## Run Llama models using Ollama
+If Ollama is already downloaded and setup in local
+* Use the below commands to run llama model
+```console
+ollama run llama3.2
+or
+ollama serve
+```
+If we don't have the models, we can pull from remote
+```console
+ollama pull llama3.2
+ollama pull nomic-embed-text
+```
+Check the models available in your local
+```console
+ollama list
+```
+Once we start llama using ollama, the APIs will be available
+```console
+//if you open it in browser, it won't open
+http://localhost:11434/v1
+```
 
