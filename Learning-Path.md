@@ -29,3 +29,4 @@
 * [Fine tune Ollama Youtube Video](https://www.youtube.com/watch?v=pTaSDVz0gok)
 * [Fine Tuning using Hugging Face Google](https://www.youtube.com/watch?v=cnGyyM0vOes&pp=ygUXZmluZSB0dW5pbmcgZ29vZ2xlIHRlY2g%3D)
 * [Fine Tuning using LORA](https://www.youtube.com/watch?v=87aG24KWvM8&pp=ygUXZmluZSB0dW5pbmcgZ29vZ2xlIHRlY2g%3D)
+* [Fine tuning python simplified](https://www.youtube.com/watch?v=uikZs6y0qgI)
