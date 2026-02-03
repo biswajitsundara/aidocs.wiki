@@ -30,3 +30,44 @@
 * [Fine Tuning using Hugging Face Google](https://www.youtube.com/watch?v=cnGyyM0vOes&pp=ygUXZmluZSB0dW5pbmcgZ29vZ2xlIHRlY2g%3D)
 * [Fine Tuning using LORA](https://www.youtube.com/watch?v=87aG24KWvM8&pp=ygUXZmluZSB0dW5pbmcgZ29vZ2xlIHRlY2g%3D)
 * [Fine tuning python simplified](https://www.youtube.com/watch?v=uikZs6y0qgI)
+
+
+
+## 4. 30days Plan
+Phase 1: The RAG Architect (Days 1–10)
+Focus: Mastering data retrieval and vector storage.
+
+Days 1–3: The "Naive" RAG. Build a script that takes a PDF, chunks it, and lets you ask questions. Use LangChain and OpenAI.
+
+Days 4–7: Vector DBs & Embeddings. Move beyond the basics. Learn the difference between "recursive character splitting" and "semantic chunking." Experiment with ChromaDB or Pinecone.
+
+Days 8–10: Evaluation (The "Engineer" Part). Use a framework like Ragas to measure your system's "Faithfulness" and "Answer Relevance."
+
+Pro Tip: An AI Engineer isn't someone who builds a chatbot; it’s someone who can prove their chatbot is 95% accurate.
+
+Phase 2: The Agentic Revolution (Days 11–20)
+Focus: Moving from linear chains to complex loops with LangGraph.
+
+Days 11–14: State Management. Learn how to pass "state" (memory) through a graph. Build a simple "Search-and-Summarize" agent.
+
+Days 15–17: Human-in-the-loop. Use LangGraph to create a "breakpoint." The AI does work, pauses, and waits for a human to click "Approve" before sending an email.
+
+Days 18–20: Multi-Agent Systems. Build a two-agent team: one agent "Writes Code" and the second agent "Reviews/Critiques" it.
+
+Phase 3: Deployment & Production (Days 21–30)
+Focus: Making your AI "real-world ready."
+
+Days 21–25: API & UI. Wrap your LangGraph logic in FastAPI and build a simple frontend using Streamlit.
+
+Days 26–28: Observability. Integrate LangSmith. Look at every "trace" to see where the LLM is wasting tokens or failing.
+
+Days 29–30: The Capstone Project. Build a "Research Assistant" that takes a URL, crawls the site, stores it in a vector DB, and writes a report—all autonomously.
+
+Your Essential Toolkit
+Keep these three concepts in your back pocket as you study:
+
+Token Management: Always monitor how many tokens you are using. Efficiency is engineering.
+
+Latency: A 30-second response time is a failed product. Learn how to stream responses.
+
+Prompt Versioning: Treat your prompts like code. Use git to track changes in your instructions.
