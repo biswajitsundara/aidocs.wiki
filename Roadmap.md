@@ -4,3 +4,6 @@
 
 ## 2. Lang Graph
 * [LangGraph Complete Course for Beginners](https://www.youtube.com/watch?v=jGg_1h0qzaM)
+
+## 3. Python
+* [Python for AI - Full Beginner Course](https://www.youtube.com/watch?v=ygXn5nV5qFc)
