@@ -7,7 +7,9 @@
 
 ### 3. Python
 * [Python for AI - Full Beginner Course](https://www.youtube.com/watch?v=ygXn5nV5qFc)
+* [Python Visually Explained](https://www.youtube.com/watch?v=VKMMqojw9OY&pp=ygUZcHl0aG9uIHZpc3VhbGx5IGV4cGxhaW5lZA%3D%3D)
 
 
-## Evaluation
+### 4. Evaluation
 * [Evaluate LLMs in Python with DeepEval](https://www.youtube.com/watch?v=HAoKJT3af7Y)
+* [Rahul Shetty Udemy Course](https://www.udemy.com/course/rag-llm-evaluation-ai-test/)
