@@ -7,3 +7,7 @@
 
 ### 3. Python
 * [Python for AI - Full Beginner Course](https://www.youtube.com/watch?v=ygXn5nV5qFc)
+
+
+## Evaluation
+* [Evaluate LLMs in Python with DeepEval](https://www.youtube.com/watch?v=HAoKJT3af7Y)
