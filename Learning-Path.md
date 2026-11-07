@@ -34,6 +34,10 @@
 * [Fine tuning python simplified](https://www.youtube.com/watch?v=uikZs6y0qgI)
 
 
+## Lang Chain
+* https://www.youtube.com/watch?v=lG7Uxts9SXs&pp=ygUWbGFuZ2NoYWluIGZyZWVjb2RlY2FtcA%3D%3D
+* https://www.youtube.com/watch?v=J7j5tCB_y4w&pp=ygUVbGFuZ2NoYWluIG5ldXJhbCBuaW5l
+
 
 ## 4. 30days Plan
 Phase 1: The RAG Architect (Days 1–10)
