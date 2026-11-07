@@ -13,3 +13,6 @@
 ### 4. Evaluation
 * [Evaluate LLMs in Python with DeepEval](https://www.youtube.com/watch?v=HAoKJT3af7Y)
 * [Rahul Shetty Udemy Course](https://www.udemy.com/course/rag-llm-evaluation-ai-test/)
+
+### 5. RAG
+* https://www.youtube.com/watch?v=mHxLXzYjQRE&pp=ygURUkFHIHBhdWxvIGRpY2hvbmU%3D
