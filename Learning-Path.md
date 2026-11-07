@@ -12,6 +12,8 @@
 * [RAG From StanfordUniversity](https://www.youtube.com/watch?v=mE7IDf2SmJg&pp=ygUMc3RhbmZvcmQgUkFH)
 * [RAG Playlist Krishnaik](https://www.youtube.com/watch?v=fZM3oX4xEyg&list=PLZoTAELRMXVM8Pf4U67L4UuDRgV4TNX9D)
 * [RAG with Ollama Krish Naik](https://www.youtube.com/watch?v=f-AXdiCyiT8&pp=ygUOcmFnIGtyaXNoIG5haWs%3D)
+* https://www.youtube.com/watch?v=ea2W8IogX80
+* https://www.youtube.com/watch?v=4KiiKQ9RVvA
 
 ## 2. Embeddings / Langchain
 * [Lang Chain by Krish Naik](https://www.youtube.com/watch?v=swCPic00c30&pp=ygUOcmFnIGtyaXNoIG5haWs%3D)
